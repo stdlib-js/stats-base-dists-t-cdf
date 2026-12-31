@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-31)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`6f60e13`](https://github.com/stdlib-js/stdlib/commit/6f60e138260fa49c3747ec429fcfa46bc988fc9a) - **docs:** fix CDF equation for negative values in `stats/base/dists/t` [(#18054)](https://github.com/stdlib-js/stdlib/pull/18054) _(by Raj Prakash)_
 -   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - **feat:** add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693) _(by Philipp Burckhardt, Karan Anand)_
 -   [`42d3459`](https://github.com/stdlib-js/stdlib/commit/42d345944ad067d4b9db02cc05b6adb2f232b635) - **style:** add missing spaces [(#15143)](https://github.com/stdlib-js/stdlib/pull/15143) _(by Philipp Burckhardt)_
 -   [`f9a255c`](https://github.com/stdlib-js/stdlib/commit/f9a255c1b848c5cc2a5b2dd96a3c2d5f9dc90cf2) - **test:** migrate `stats/base/dists/t/cdf` to ULP-based assertions [(#15135)](https://github.com/stdlib-js/stdlib/pull/15135) _(by Aryan kumar)_
@@ -48,11 +49,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Karan Anand
 -   Philipp Burckhardt
+-   Raj Prakash
 
 </section>
 
