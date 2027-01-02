@@ -46,7 +46,7 @@ F(x;\nu) = \tfrac{1}{2} + \tfrac{1}{2} \mathop{\mathrm{sgn}}(x) \left( 1 - \frac
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="F(x;\nu) = \tfrac{1}{2} + \tfrac{1}{2} \operatorname{sgn}(x) \left( 1 - \frac{\operatorname{Beta}(\tfrac{\nu}{\nu + x^2};\,\tfrac{\nu}{2},\tfrac{1}{2})}{\operatorname{Beta}(\tfrac{\nu}{2}, \tfrac{1}{2})} \right)" data-equation="eq:t_cdf">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@51534079fef45e990850102147e8945fb023d1d0/lib/node_modules/@stdlib/stats/base/dists/t/cdf/docs/img/equation_t_cdf.svg" alt="Cumulative distribution function (CDF) for a Student's t distribution.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@e3348303731c1d141555c3739af01e4abab2b704/lib/node_modules/@stdlib/stats/base/dists/t/cdf/docs/img/equation_t_cdf.svg" alt="Cumulative distribution function (CDF) for a Student's t distribution.">
     <br>
 </div> -->
 
@@ -293,7 +293,7 @@ See [LICENSE][stdlib-license].
 
 ## Copyright
 
-Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
+Copyright &copy; 2016-2027. The Stdlib [Authors][stdlib-authors].
 
 </section>
 

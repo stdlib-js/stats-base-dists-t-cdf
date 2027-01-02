@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -34,6 +34,8 @@ This release closes the following issue:
 
 <details>
 
+-   [`385db99`](https://github.com/stdlib-js/stdlib/commit/385db99cead9a120faf0f62259663ba0cc44f36b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`8c5ba10`](https://github.com/stdlib-js/stdlib/commit/8c5ba1077ca8ff799daaa9b893468b11a4f152df) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`6f60e13`](https://github.com/stdlib-js/stdlib/commit/6f60e138260fa49c3747ec429fcfa46bc988fc9a) - **docs:** fix CDF equation for negative values in `stats/base/dists/t` [(#18054)](https://github.com/stdlib-js/stdlib/pull/18054) _(by Raj Prakash)_
 -   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - **feat:** add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693) _(by Philipp Burckhardt, Karan Anand)_
 -   [`42d3459`](https://github.com/stdlib-js/stdlib/commit/42d345944ad067d4b9db02cc05b6adb2f232b635) - **style:** add missing spaces [(#15143)](https://github.com/stdlib-js/stdlib/pull/15143) _(by Philipp Burckhardt)_
